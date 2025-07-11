@@ -1,1 +1,0 @@
-{"virtualbox":{"/vagrant":{"disabled":false,"guestpath":"/vagrant","hostpath":"/home/student/RTSMINILAB","__vagrantfile":true},"/srv/oraclelinux":{"create":true,"guestpath":"/srv/oraclelinux","hostpath":"/home/student/RTSMINILAB/synced/oraclelinux","disabled":false,"__vagrantfile":true}}}
